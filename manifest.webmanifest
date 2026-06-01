@@ -1,0 +1,19 @@
+{
+  "name": "Sunny Acres Farm Game",
+  "short_name": "Sunny Acres",
+  "description": "Casova farmarska hra s posouvatelnou mapou a lokalnim ulozenim.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#d8edc5",
+  "theme_color": "#4b9255",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

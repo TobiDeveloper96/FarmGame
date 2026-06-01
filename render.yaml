@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sunny-acres-farm-game
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/status
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: sunny-acres-data
+      mountPath: /var/data
+      sizeGB: 1

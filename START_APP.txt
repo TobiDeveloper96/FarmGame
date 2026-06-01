@@ -1,0 +1,30 @@
+SUNNY ACRES - INSTALOVATELNA APLIKACE
+
+1. Otevri terminal v teto slozce.
+2. Spust herni server:
+
+   python app_server.py
+
+3. V prohlizeci otevri:
+
+   http://localhost:8080
+
+4. Pouzij tlacitko "Nainstalovat", ktere se objevi vlevo dole.
+
+Hra funguje i bez instalace. Po prvnim otevreni pres server je dostupna offline.
+
+Server vytvori soubor sunny_acres.db. V nem jsou sdilene ucty, farmy a mince.
+Pro hrani z mobilu otevri IP adresu pocitace ve stejne Wi-Fi siti, napriklad:
+
+   http://192.168.1.20:8080
+
+Pri otevreni pouhym dvojklikem zustava dostupny lokalni rezim IndexedDB.
+
+ONLINE NASAZENI NA RENDER
+
+1. Nahraj obsah teto slozky do GitHub repozitare.
+2. Na https://render.com zvol New > Blueprint.
+3. Pripoj repozitar. Render automaticky pouzije soubor render.yaml.
+4. Po nasazeni dostanes verejnou HTTPS adresu pro pocitac i mobil.
+
+Konfigurace pouziva persistentni disk /var/data pro databazi sunny_acres.db.
